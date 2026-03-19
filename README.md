@@ -1,70 +1,177 @@
-# Getting Started with Create React App
+<h1 align="center">✈️ Travel Booking System (MERN-style)</h1>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+🌍 A full-stack Travel Booking System built with React, Node.js, Express, and MySQL  
+</p>
 
-## Available Scripts
+<p align="center">
+  <img src="https://img.shields.io/badge/React-Frontend-blue?style=for-the-badge&logo=react">
+  <img src="https://img.shields.io/badge/Node.js-Backend-green?style=for-the-badge&logo=node.js">
+  <img src="https://img.shields.io/badge/Express.js-API-black?style=for-the-badge&logo=express">
+  <img src="https://img.shields.io/badge/MySQL-Database-orange?style=for-the-badge&logo=mysql">
+</p>
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📖 About The Project
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The **Travel Booking System** is a full-stack web application that allows users to explore destinations, view travel packages, and book trips بسهولة.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+It is developed using **React for frontend**, **Node.js & Express for backend**, and **MySQL as the database**.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ✨ Features
 
-### `npm run build`
+✔️ User Registration & Login
+✔️ Browse Travel Packages
+✔️ View Package Details
+✔️ Book Trips Online
+✔️ Admin Panel for Managing Packages
+✔️ REST API Integration
+✔️ Responsive UI
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Layer    | Technology          |
+| -------- | ------------------- |
+| Frontend | React.js            |
+| Backend  | Node.js, Express.js |
+| Database | MySQL               |
+| API Type | REST API            |
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📸 Screenshots
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 🏝️ Home Page
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+<p align="center">
+  <img src="screenshots/home.png" width="700">
+</p>
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 📦 Packages Page
 
-## Learn More
+<p align="center">
+  <img src="screenshots/packages.png" width="700">
+</p>
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 🧾 Booking Page
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+<p align="center">
+  <img src="screenshots/booking.png" width="700">
+</p>
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## ⚙️ Installation & Setup
 
-### Analyzing the Bundle Size
+### 1️⃣ Clone Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+git clone https://github.com/your-username/travel-booking-system.git
+cd travel-booking-system
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🔹 Backend Setup (Node.js)
 
-### Advanced Configuration
+```bash
+cd backend
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Create `.env` file:
 
-### Deployment
+```env
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=travel_db
+PORT=5000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Run backend:
 
-### `npm run build` fails to minify
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 🔹 Frontend Setup (React)
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+---
+
+## 🗄️ Database Setup
+
+1. Open phpMyAdmin / MySQL
+2. Create database:
+
+```sql
+travel_db
+```
+
+3. Import:
+
+```text
+database.sql
+```
+
+---
+
+## 🔑 Default Login
+
+| Role  | Username | Password |
+| ----- | -------- | -------- |
+| Admin | admin    | admin123 |
+
+---
+
+## 📌 API Endpoints (Sample)
+
+* `POST /api/auth/login` → User login
+* `GET /api/packages` → Get all packages
+* `POST /api/bookings` → Create booking
+
+---
+
+## 📌 Future Improvements
+
+💳 Payment Gateway Integration
+⭐ Reviews & Ratings
+📍 Google Maps Integration
+🔐 JWT Authentication
+📱 Mobile Responsive Enhancements
+
+---
+
+## 🧠 What I Learned
+
+* Full-stack development using React & Node.js
+* REST API design
+* Database integration with MySQL
+* Authentication & state management
+
+---
+
+## 👨‍💻 Author
+
+**Sasan**
+🎓 Undergraduate IT Student
+💻 Full Stack Developer
+
+---
+
+## 🌟 Support
+
+If you like this project, give it a ⭐ on GitHub 🚀
