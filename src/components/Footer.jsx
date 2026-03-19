@@ -37,7 +37,7 @@ export default function Footer() {
       </div>
 
       <div className="text-center text-gray-400 mt-8">
-        © 2026 TravelEase. All rights reserved.
+        © 2023 TravelEase. All rights reserved.
       </div>
 
     </footer>
