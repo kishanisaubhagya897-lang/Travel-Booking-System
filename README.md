@@ -40,29 +40,51 @@ It is developed using **React for frontend**, **Node.js & Express for backend**,
 | Frontend | React.js            |
 | Backend  | Node.js, Express.js |
 | Database | MySQL               |
-| API Type | REST API            |
 
 ---
 
 ## 📸 Screenshots
+✨ Landing Page
 
-### 🏝️ Home Page
+![Landing Page](src/screenshots/landing_page.png)
 
-<p align="center">
-  <img src="screenshots/home.png" width="700">
-</p>
+---
 
-### 📦 Packages Page
+🔐 User Login
 
-<p align="center">
-  <img src="screenshots/packages.png" width="700">
-</p>
+![Login Page](src/screenshots/login.png)
 
-### 🧾 Booking Page
+---
+🔐 User Registration
 
-<p align="center">
-  <img src="screenshots/booking.png" width="700">
-</p>
+![Register_User](src/screenshots/register.png)
+
+📊 Dashboard
+
+![Dashboard](src/screenshots/dashboard.png)
+
+---
+📋 Home Page
+
+![Home_Page](src/screenshots/h1.png)
+![Home_Page](src/screenshots/h2.png)
+![Home_Page](src/screenshots/h3.png)
+
+---
+🏝️ Hotels
+
+![Hotels](src/screenshots/hotel.png)
+
+---
+📍 Vehicles
+
+![Vehicles](src/screenshots/vehicle.png)
+
+---
+
+🧾 Agents
+
+![Agents](src/screenshots/agent.png)
 
 ---
 
@@ -71,7 +93,7 @@ It is developed using **React for frontend**, **Node.js & Express for backend**,
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/travel-booking-system.git
+git clone https://github.com/kishanisaubhagya897-lang/travel-booking-system.git
 cd travel-booking-system
 ```
 
@@ -90,7 +112,7 @@ Create `.env` file:
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=
-DB_NAME=travel_db
+DB_NAME=tbs
 PORT=5000
 ```
 
@@ -114,51 +136,25 @@ npm start
 
 ## 🗄️ Database Setup
 
-1. Open phpMyAdmin / MySQL
-2. Create database:
+To set up the database:
 
-```sql
-travel_db
-```
+* Open phpMyAdmin
+* Create a new database:
+   tbs
+* Import the SQL file:
+   * Click **Import**
+   * Choose file: `tbs.sql`
+   * Click **Go**
 
-3. Import:
 
-```text
-database.sql
-```
-
----
-
-## 🔑 Default Login
-
-| Role  | Username | Password |
-| ----- | -------- | -------- |
-| Admin | admin    | admin123 |
-
----
-
-## 📌 API Endpoints (Sample)
-
-* `POST /api/auth/login` → User login
-* `GET /api/packages` → Get all packages
-* `POST /api/bookings` → Create booking
-
----
-
-## 📌 Future Improvements
-
-💳 Payment Gateway Integration
-⭐ Reviews & Ratings
-📍 Google Maps Integration
-🔐 JWT Authentication
-📱 Mobile Responsive Enhancements
+📁 Database file included in this repository:
+[Download Database](tbs.sql)
 
 ---
 
 ## 🧠 What I Learned
 
 * Full-stack development using React & Node.js
-* REST API design
 * Database integration with MySQL
 * Authentication & state management
 
@@ -166,7 +162,7 @@ database.sql
 
 ## 👨‍💻 Author
 
-**Sasan**
+**Saubhagya**
 🎓 Undergraduate IT Student
 💻 Full Stack Developer
 
