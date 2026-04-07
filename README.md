@@ -15,7 +15,7 @@
 
 ## 📖 About The Project
 
-The **Travel Booking System** is a full-stack web application that allows users to explore destinations, view travel packages, and book trips بسهولة.
+The **Travel Booking System** is a full-stack web application that allows users to explore destinations, view travel packages, and book trips.
 
 It is developed using **React for frontend**, **Node.js & Express for backend**, and **MySQL as the database**.
 
